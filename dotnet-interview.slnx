@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Apps/">
+    <Project Path="HerbiWorld/HerbiWorld.csproj" />
+  </Folder>
+  <Folder Name="/Orchestrator/">
+    <Project Path="dotnet-interview.AppHost/dotnet-interview.AppHost.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="dotnet-interview.ServiceDefaults/dotnet-interview.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="HerbiWorld.Tests/HerbiWorld.Tests.csproj" />
+  </Folder>
+</Solution>

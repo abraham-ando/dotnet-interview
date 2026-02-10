@@ -1,0 +1,6 @@
+@HerbiWorld_HostAddress = http://localhost:5101
+
+GET {{HerbiWorld_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
